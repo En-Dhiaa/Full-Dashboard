@@ -1,0 +1,56 @@
+/* Theme Stylesheets for Agriculture & Veterinary ERP */
+
+:root {
+  /* Light Theme Variables */
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-hover: #f1f5f9;
+  --bg-active: #e2e8f0;
+  
+  --border-color: rgba(15, 23, 42, 0.08);
+  --border-hover: rgba(15, 23, 42, 0.15);
+  
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  
+  --primary: #0D522C;
+  --primary-rgb: 13, 82, 44;
+  --secondary: #4EAA37;
+  --secondary-rgb: 78, 170, 55;
+  
+  --success: #16a34a;
+  --warning: #eab308;
+  --danger: #dc2626;
+  --info: #2563eb;
+  
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 72px;
+  --header-height: 70px;
+  
+  --card-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+  --card-border: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.dark {
+  /* Dark Theme Variables */
+  --bg-primary: #140c08;
+  --bg-secondary: #271511;
+  --bg-hover: #1f2937;
+  --bg-active: #374151;
+  
+  --border-color: rgba(255, 255, 255, 0.08);
+  --border-hover: rgba(255, 255, 255, 0.15);
+  
+  --text-primary: #f9fafb;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+  
+  --primary: #4EAA37;
+  --primary-rgb: 78, 170, 55;
+  --secondary: #0D522C;
+  --secondary-rgb: 13, 82, 44;
+  
+  --card-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.3), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+  --card-border: 1px solid rgba(255, 255, 255, 0.06);
+}

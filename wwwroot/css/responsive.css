@@ -1,0 +1,40 @@
+/* Responsive Layout Tweaks for ERP Mobile and 4K displays */
+
+/* Mobile view changes */
+@media (max-width: 768px) {
+  #sidebar {
+    position: fixed;
+    z-index: 50;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+  }
+  
+  [dir="rtl"] #sidebar {
+    left: auto;
+    right: 0;
+    transform: translateX(100%);
+  }
+
+  #sidebar.mobile-visible {
+    transform: translateX(0);
+  }
+
+  #top-header {
+    padding: 0 1rem;
+  }
+
+  #app-content {
+    padding: 1rem;
+  }
+}
+
+/* 32-inch Screens & Ultra-Wide Monitor Enhancements */
+@media (min-width: 2560px) {
+  #app-content {
+    max-width: 2400px;
+    margin: 0 auto;
+  }
+}

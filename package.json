@@ -1,0 +1,21 @@
+{
+  "name": "agriculture-veterinary-erp-dashboard",
+  "version": "1.0.0",
+  "description": "Enterprise Agriculture & Veterinary ERP Platform Frontend",
+  "main": "wwwroot/index.html",
+  "scripts": {
+    "dev": "npx http-server wwwroot -p 3000 -o"
+  },
+  "keywords": [
+    "erp",
+    "agriculture",
+    "veterinary",
+    "dashboard",
+    "vanilla-js"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

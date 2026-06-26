@@ -1,0 +1,15 @@
+/* RTL Style Rules for Arabic Localization */
+
+[dir="rtl"] {
+  font-family: 'Cairo', sans-serif;
+}
+
+[dir="rtl"] .sidebar-link.active {
+  border-inline-start: 4px solid var(--primary);
+  border-inline-end: none;
+}
+
+/* RTL Specific Flex and Alignment overrides if necessary */
+[dir="rtl"] .rtl-flip {
+  transform: scaleX(-1);
+}

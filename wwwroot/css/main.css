@@ -1,0 +1,152 @@
+/* Local Fonts Fallback Configured */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+body {
+  font-family: 'Cairo', 'Inter', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  height: 100vh;
+}
+
+/* Scrollbar Customization */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Layout Structural Styles */
+#app-root {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+#sidebar {
+  width: var(--sidebar-width);
+  height: 100vh;
+  background-color: var(--bg-secondary);
+  /* separation border is set dynamically in JS (RTL-aware) */
+  flex-shrink: 0;
+  transition: width 0.32s cubic-bezier(0.4, 0, 0.2, 1), border-left-color 0.18s ease, border-right-color 0.18s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+#sidebar.collapsed {
+  width: var(--sidebar-collapsed-width);
+}
+
+#main-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#top-header {
+  height: var(--header-height);
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  flex-shrink: 0;
+}
+
+#app-content {
+  flex-grow: 1;
+  padding: 1.5rem;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background-color: var(--bg-primary);
+}
+
+/* Glassmorphism cards */
+.glass-card {
+  background-color: var(--bg-secondary);
+  border: var(--card-border);
+  box-shadow: var(--card-shadow);
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+/* Form Styles */
+.form-input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  outline: none;
+}
+.form-input:focus {
+  border-color: var(--primary);
+}
+
+/* Shimmer Loading UI */
+.shimmer {
+  background: linear-gradient(90deg, var(--bg-primary) 25%, var(--bg-hover) 50%, var(--bg-primary) 75%);
+  background-size: 200% 100%;
+  animation: shimmer-anim 1.5s infinite;
+}
+@keyframes shimmer-anim {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Active Highlight Styling for Sidebar */
+.sidebar-link.active {
+  background-color: rgba(var(--primary-rgb), 0.12);
+  color: var(--primary);
+  border-inline-end: 4px solid var(--primary);
+}
+
+/* Sidebar link spacing & hierarchy polish */
+.sidebar-link {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  margin: 0.25rem 0.375rem;
+  border-radius: 10px;
+}
+
+/* Minor header alignment polish */
+#top-header .flex.items-center.gap-3 > .hidden.sm\:flex {
+  margin-left: 0.25rem;
+}
+
+/* Animation utilities */
+.fade-in {
+  animation: fadeIn 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Dialog styles */
+.custom-dialog-backdrop { }
+.custom-dialog { transform: translateY(4px); transition: transform 0.18s ease, opacity 0.18s ease; }
+.custom-dialog-backdrop .custom-dialog:focus { outline: none; }
+.custom-dialog .form-input { background-color: var(--bg-primary); }
+
